@@ -1,0 +1,6 @@
+{
+  "name": "Raksha Bandhan Sister Challenge",
+  "description": "A festive, interactive digital Raksha Bandhan surprise envelope and 10-question scenario challenge dedicated to my sister.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
